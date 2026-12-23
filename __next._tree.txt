@@ -1,0 +1,2 @@
+:HL["/hse-quote-calculator/_next/static/css/25d0dbe286dedd89.css","style"]
+0:{"buildId":"uXJg-9Dg0GbrYea8MN4SJ","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

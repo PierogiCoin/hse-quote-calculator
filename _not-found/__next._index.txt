@@ -1,5 +1,5 @@
 1:"$Sreact.fragment"
-2:I[1696,[],""]
-3:I[582,[],""]
-:HL["/hse-quote-calculator/_next/static/css/25d0dbe286dedd89.css","style"]
-0:{"buildId":"uXJg-9Dg0GbrYea8MN4SJ","rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/hse-quote-calculator/_next/static/css/25d0dbe286dedd89.css","precedence":"next"}]],["$","html",null,{"lang":"pl","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}]}]]}],"loading":null,"isPartial":false}
+2:I[7121,[],""]
+3:I[4581,[],""]
+:HL["/hse-quote-calculator/_next/static/css/21ff08f08063f79a.css","style"]
+0:{"buildId":"eEWZmgBU07xdg-SGB84UA","rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/hse-quote-calculator/_next/static/css/21ff08f08063f79a.css","precedence":"next"}]],["$","html",null,{"lang":"pl","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}]}]]}],"loading":null,"isPartial":false}
